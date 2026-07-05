@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables (never commit real secrets)
+.env
+.env.local
+backend/.env
+worker/.env
+frontend/.env
+frontend/.env.local
+
+# Build output
+dist/
+build/
+.next/
+out/
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+logs/
+
+# Testing
+coverage/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Package manager locks (keep ONE — see note below)
+# If using npm workspaces with a single root lockfile, do NOT ignore
+# package-lock.json. Only uncomment below if you switch package managers.
+# yarn.lock
+# pnpm-lock.yaml
+#backend/*.json
+#!backend/package.json
+#!backend/tsconfig.json
